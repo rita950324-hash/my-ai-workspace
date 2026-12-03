@@ -8,45 +8,50 @@
 <style>
 :root{--bg:#f5f4f0;--card:#fff;--ink:#20211f;--muted:#777970;--line:#e8e7e1;--accent:#425b50}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC",sans-serif}
-main{max-width:760px;margin:auto;padding:30px 18px 50px}
-.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
-.kicker{font-size:11px;letter-spacing:2px;color:var(--muted);font-weight:700}
-h1{font-size:30px;letter-spacing:-1px;margin:6px 0}
+main{max-width:760px;margin:auto;padding:30px 18px 50px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+.kicker{font-size:11px;letter-spacing:2px;color:var(--muted);font-weight:700}h1{font-size:30px;letter-spacing:-1px;margin:6px 0}
 .pill{border:1px solid var(--line);border-radius:30px;padding:8px 11px;font-size:11px;color:var(--accent);background:#fff}
-.hero{background:#e8ece7;border-radius:22px;padding:22px;margin-bottom:25px}
-.hero h2{font-size:20px;margin:0 0 7px}.hero p{margin:0;color:#606b63;font-size:13px;line-height:1.6}
+.hero{background:#e8ece7;border-radius:22px;padding:22px;margin-bottom:25px}.hero h2{font-size:20px;margin:0 0 7px}.hero p{margin:0;color:#606b63;font-size:13px;line-height:1.6}
 .section{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:1px;margin:24px 2px 12px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px;min-width:0}
-.cardhead{display:flex;align-items:center;gap:9px;margin-bottom:12px}
-.icon{width:34px;height:34px;border-radius:11px;background:#eef1ed;display:grid;place-items:center;font-size:18px}
-.card h3{font-size:14px;margin:0}.card small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
-.links{display:flex;flex-direction:column;gap:7px}
-a.link{display:block;text-decoration:none;color:#42463f;background:#f7f7f4;border-radius:10px;padding:10px;font-size:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;min-width:0}
+.cardtop{display:flex;align-items:center;gap:10px;padding:16px;cursor:pointer;min-height:82px}
+.icon{width:36px;height:36px;border-radius:11px;background:#eef1ed;display:grid;place-items:center;font-size:18px;flex-shrink:0}
+.card h3{font-size:14px;margin:0}.card small{display:block;color:var(--muted);font-size:10px;margin-top:4px}
+.chev{margin-left:auto;color:#899087;font-size:18px;transition:transform .2s}.card.open .chev{transform:rotate(180deg)}
+.detail{display:none;border-top:1px solid var(--line);padding:12px}.card.open .detail{display:block}
+.links{display:flex;flex-direction:column;gap:7px}a.link{display:block;text-decoration:none;color:#42463f;background:#f7f7f4;border-radius:10px;padding:11px;font-size:12px}
 a.link:after{content:"↗";float:right;color:#899087}
-.note{margin-top:22px;color:var(--muted);font-size:11px;line-height:1.6}
-footer{text-align:center;color:#9a9b94;font-size:10px;margin-top:28px}
+.note{margin-top:22px;color:var(--muted);font-size:11px;line-height:1.6}footer{text-align:center;color:#9a9b94;font-size:10px;margin-top:28px}
 @media(min-width:600px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}main{padding-top:42px}}
 </style>
 </head>
 <body><main>
 <div class="top"><div><div class="kicker">PERSONAL OPERATING SYSTEM</div><h1>My AI Workspace</h1></div><div class="pill">个人工作台</div></div>
-<div class="hero"><h2>今天想推进什么？</h2><p>选择一个工作室，再进入对应任务。所有入口目前先打开 ChatGPT；绑定专属聊天链接后，就能直达具体对话。</p></div>
-<div class="section">YOUR WORKSPACES · 六大工作室</div>
+<div class="hero"><h2>今天想推进什么？</h2><p>点击一个工作室，查看它的功能分类；再点击具体功能，进入对应的 ChatGPT 对话。工作室总览就在这里，不需要另外创建页面。</p></div>
+<div class="section">YOUR WORKSPACES · 点击大类展开</div>
 <div class="grid">
-<section class="card"><div class="cardhead"><div class="icon">🧭</div><div><h3>00｜AI 总指挥中心</h3><small>战略 · 任务 · 知识 · 自动化</small></div></div><div class="links">
-<a class="link" href="https://chatgpt.com/">个人战略地图</a><a class="link" href="https://chatgpt.com/">每周任务管理</a><a class="link" href="https://chatgpt.com/">知识资产库</a><a class="link" href="https://chatgpt.com/">AI 自动化清单</a></div></section>
-<section class="card"><div class="cardhead"><div class="icon">📈</div><div><h3>01｜投资研究室</h3><small>宏观 · 公司 · 交易 · 风险</small></div></div><div class="links">
-<a class="link" href="https://chatgpt.com/">全球宏观研究</a><a class="link" href="https://chatgpt.com/">行业与公司分析</a><a class="link" href="https://chatgpt.com/">技术分析与日内交易</a><a class="link" href="https://chatgpt.com/">投资组合管理</a><a class="link" href="https://chatgpt.com/">个人交易日志</a><a class="link" href="https://chatgpt.com/">每月投资复盘</a></div></section>
-<section class="card"><div class="cardhead"><div class="icon">💡</div><div><h3>02｜商业创新实验室</h3><small>创业 · 品牌 · 市场 · 财务</small></div></div><div class="links">
-<a class="link" href="https://chatgpt.com/">市场调研</a><a class="link" href="https://chatgpt.com/">创业机会</a><a class="link" href="https://chatgpt.com/">品牌定位</a><a class="link" href="https://chatgpt.com/">商业模式与财务测算</a><a class="link" href="https://chatgpt.com/">竞品分析</a></div></section>
-<section class="card"><div class="cardhead"><div class="icon">🎨</div><div><h3>03｜创意设计工作室</h3><small>视觉 · 摄影 · 视频 · 内容</small></div></div><div class="links">
-<a class="link" href="https://chatgpt.com/">视觉灵感</a><a class="link" href="https://chatgpt.com/">品牌与产品设计</a><a class="link" href="https://chatgpt.com/">摄影与修图</a><a class="link" href="https://chatgpt.com/">视频创作</a><a class="link" href="https://chatgpt.com/">内容策划</a></div></section>
-<section class="card"><div class="cardhead"><div class="icon">📚</div><div><h3>04｜AI 学习与个人成长</h3><small>AI · 语言 · 阅读 · 能力</small></div></div><div class="links">
-<a class="link" href="https://chatgpt.com/">AI 工具学习</a><a class="link" href="https://chatgpt.com/">英语训练</a><a class="link" href="https://chatgpt.com/">日语与韩语</a><a class="link" href="https://chatgpt.com/">阅读与知识管理</a></div></section>
-<section class="card"><div class="cardhead"><div class="icon">⚙️</div><div><h3>05｜工作与运营中心</h3><small>直播 · 电商 · 销售 · 运营</small></div></div><div class="links">
-<a class="link" href="https://chatgpt.com/">直播销售训练</a><a class="link" href="https://chatgpt.com/">跨境电商运营</a><a class="link" href="https://chatgpt.com/">运营数据分析</a><a class="link" href="https://chatgpt.com/">工作流程优化</a></div></section>
+<section class="card"><div class="cardtop" role="button" tabindex="0" aria-expanded="false"><div class="icon">🧭</div><div><h3>00｜AI 总指挥中心</h3><small>战略 · 任务 · 知识 · 自动化</small></div><span class="chev">⌄</span></div><div class="detail"><div class="links">
+<a class="link" href="https://chatgpt.com/">个人战略地图</a><a class="link" href="https://chatgpt.com/">每周任务管理</a><a class="link" href="https://chatgpt.com/">知识资产库</a><a class="link" href="https://chatgpt.com/">AI 自动化清单</a></div></div></section>
+<section class="card"><div class="cardtop" role="button" tabindex="0" aria-expanded="false"><div class="icon">📈</div><div><h3>01｜投资研究室</h3><small>宏观 · 公司 · 交易 · 风险</small></div><span class="chev">⌄</span></div><div class="detail"><div class="links">
+<a class="link" href="https://chatgpt.com/">全球宏观与市场研究</a><a class="link" href="https://chatgpt.com/">行业与公司基本面研究</a><a class="link" href="https://chatgpt.com/">技术分析与日内交易</a><a class="link" href="https://chatgpt.com/">投资组合与资产配置</a><a class="link" href="https://chatgpt.com/">个人交易日志</a><a class="link" href="https://chatgpt.com/">每月投资复盘</a></div></div></section>
+<section class="card"><div class="cardtop" role="button" tabindex="0" aria-expanded="false"><div class="icon">💡</div><div><h3>02｜商业创新实验室</h3><small>创业 · 品牌 · 市场 · 财务</small></div><span class="chev">⌄</span></div><div class="detail"><div class="links">
+<a class="link" href="https://chatgpt.com/">市场调研</a><a class="link" href="https://chatgpt.com/">创业机会</a><a class="link" href="https://chatgpt.com/">品牌定位</a><a class="link" href="https://chatgpt.com/">商业模式与财务测算</a><a class="link" href="https://chatgpt.com/">竞品分析</a></div></div></section>
+<section class="card"><div class="cardtop" role="button" tabindex="0" aria-expanded="false"><div class="icon">🎨</div><div><h3>03｜创意设计工作室</h3><small>视觉 · 摄影 · 视频 · 内容</small></div><span class="chev">⌄</span></div><div class="detail"><div class="links">
+<a class="link" href="https://chatgpt.com/">视觉灵感</a><a class="link" href="https://chatgpt.com/">品牌与产品设计</a><a class="link" href="https://chatgpt.com/">摄影与修图</a><a class="link" href="https://chatgpt.com/">视频创作</a><a class="link" href="https://chatgpt.com/">内容策划</a></div></div></section>
+<section class="card"><div class="cardtop" role="button" tabindex="0" aria-expanded="false"><div class="icon">📚</div><div><h3>04｜AI 学习与个人成长</h3><small>AI · 语言 · 阅读 · 能力</small></div><span class="chev">⌄</span></div><div class="detail"><div class="links">
+<a class="link" href="https://chatgpt.com/">AI 工具学习</a><a class="link" href="https://chatgpt.com/">英语训练</a><a class="link" href="https://chatgpt.com/">日语与韩语</a><a class="link" href="https://chatgpt.com/">阅读与知识管理</a></div></div></section>
+<section class="card"><div class="cardtop" role="button" tabindex="0" aria-expanded="false"><div class="icon">⚙️</div><div><h3>05｜工作与运营中心</h3><small>直播 · 电商 · 销售 · 运营</small></div><span class="chev">⌄</span></div><div class="detail"><div class="links">
+<a class="link" href="https://chatgpt.com/">直播销售训练</a><a class="link" href="https://chatgpt.com/">跨境电商运营</a><a class="link" href="https://chatgpt.com/">运营数据分析</a><a class="link" href="https://chatgpt.com/">工作流程优化</a></div></div></section>
 </div>
-<p class="note">使用说明：这是你的免费导航首页原型。当前分类入口先统一打开 ChatGPT，尚未绑定你账号里的具体项目和聊天。下一步把每个真实聊天的分享链接填入对应入口，就能实现直达。不要把私人聊天链接公开分享。</p>
+<p class="note">说明：点击大类可展开工作室总览，点击小类目前会打开 ChatGPT 首页。下一步将逐个替换为你真实的专属聊天链接。请勿把私人聊天链接公开分享。</p>
 <footer>MY AI OS · YOUR PERSONAL WORKSPACE</footer>
-</main></body></html>
+</main>
+<script>
+document.querySelectorAll('.cardtop').forEach(el=>{
+ const toggle=()=>{const card=el.closest('.card');card.classList.toggle('open');el.setAttribute('aria-expanded',card.classList.contains('open')?'true':'false')};
+ el.addEventListener('click',toggle);
+ el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
+});
+</script>
+</body></html>
